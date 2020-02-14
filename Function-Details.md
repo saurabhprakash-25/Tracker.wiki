@@ -1,0 +1,1 @@
+This page explains the functionality of the software.
