@@ -1,1 +1,0 @@
-This page explains the technical details for the software.
